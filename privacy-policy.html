@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skidstrike — Privacy Policy &amp; Account Deletion</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 780px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.65; }
+    h1, h2 { line-height: 1.25; }
+    h1 { margin-bottom: 4px; }
+    .meta { opacity: 0.75; margin-top: 0; }
+    h2 { margin-top: 28px; border-bottom: 1px solid rgba(128,128,128,0.25); padding-bottom: 6px; }
+    code { padding: 2px 6px; border-radius: 4px; background: rgba(128,128,128,0.15); }
+    .box { padding: 16px 18px; border-radius: 10px; border: 1px solid rgba(128,128,128,0.3); margin: 16px 0; }
+  </style>
+</head>
+<body>
+  <h1>Skidstrike Privacy Policy</h1>
+  <p class="meta">Effective date: December 2, 2026 &middot; Developer: Alexey Mihaylov &middot; App package: <code>dev.palmrun.game</code></p>
+
+  <h2>1. Contact</h2>
+  <p>Skidstrike is developed and operated by Alexey Mihaylov. For privacy questions, data requests, or account deletion requests regarding Skidstrike, contact <a href="mailto:gfxalexey@gmail.com">gfxalexey@gmail.com</a>.</p>
+
+  <h2>2. Data Stored Locally on Your Device</h2>
+  <p>Skidstrike saves your local career XP, last selected car and track, control and audio preferences, vehicle appearance settings, and multiplayer connection preferences on your device. Removing the app or clearing its local app data removes these local records.</p>
+
+  <h2>3. Optional Skidstrike Profile</h2>
+  <p>Creating a Skidstrike profile is optional. If you create a profile, the game generates a private recovery code on your device and authenticates with the Skidstrike account service over encrypted HTTPS. The account service stores:</p>
+  <ul>
+    <li>A cryptographic SHA-256 hash of your recovery code (the plaintext recovery code is never stored on the server)</li>
+    <li>A randomly generated profile identifier (UUID)</li>
+    <li>Your Stars balance, Career Coins, Career XP, unlocked cosmetic parts, unlocked vehicles, engine upgrades, and career event medals</li>
+  </ul>
+  <p>This information is used solely to restore your profile across devices, save progression and rewards, redeem gift coupons, and prevent duplicate purchase credits. Keep your recovery code private.</p>
+
+  <h2>4. Online Multiplayer</h2>
+  <p>When you join or create a private online multiplayer room, Skidstrike sends your chosen display name, room code, selected car and cosmetics, readiness state, room chat messages, and race synchronization messages to the Skidstrike multiplayer relay over encrypted WebSockets (<code>wss://</code>).</p>
+  <p>Other players in the same private room can see your display name and room chat messages. The multiplayer relay keeps active rooms and the latest 40 chat messages per room in volatile memory only and does not write chat history to a database. Room state and chat are discarded when the room closes or the relay restarts.</p>
+  <p>If you manually configure a custom development relay server, that server's operator is responsible for its own privacy practices.</p>
+
+  <h2>5. In-App Purchases, Coupons &amp; Advertising</h2>
+  <p>Skidstrike is free to play and does not include third-party advertising SDKs. Where optional in-app purchases (such as Stars packs or vehicles) are available, Google Play or the Apple App Store processes your payment. Skidstrike does not receive or store your payment card details.</p>
+  <p>To verify consumable Star pack purchases and prevent duplicate credits, Skidstrike sends the store name, product identifier, and purchase token or receipt to the Skidstrike account service, which stores a cryptographic hash of the token or receipt linked to your profile identifier. When redeeming a gift coupon, the game sends the coupon code over HTTPS; the server verifies it against stored hashes and records that your profile redeemed the coupon.</p>
+
+  <h2>6. Network Infrastructure &amp; Security</h2>
+  <p>All connections to the default Skidstrike multiplayer relay and account service are encrypted in transit via HTTPS and WSS through Cloudflare and our hosting infrastructure. Standard network infrastructure processes technical connection metadata (such as IP addresses and routing headers) transiently to deliver traffic and protect against abuse. We do not sell your personal data or share it with third-party data brokers or advertisers.</p>
+
+  <h2>7. Audience</h2>
+  <p>Skidstrike is intended for players aged 13 and older. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided personal data through the game, please contact <a href="mailto:gfxalexey@gmail.com">gfxalexey@gmail.com</a> so we can promptly delete it.</p>
+
+  <h2 id="account-deletion">8. Your Choices &amp; Account / Data Deletion</h2>
+  <div class="box">
+    <p><strong>How to request deletion of your Skidstrike profile and server data:</strong></p>
+    <ol>
+      <li>Email <a href="mailto:gfxalexey@gmail.com?subject=Skidstrike%20Account%20Deletion%20Request">gfxalexey@gmail.com</a> with the subject <code>Skidstrike Account Deletion Request</code>.</li>
+      <li>To verify ownership without sharing sensitive personal details, include either your Skidstrike profile ID (or the first and last 8 characters of your recovery code) and state whether you want your entire profile deleted.</li>
+      <li>Upon verification, we permanently delete your profile record, recovery-code hash, Stars/Coins balance, career progression, unlocks, and coupon/purchase credit records from the Skidstrike database within 30 days (except where minimal transaction hashes must be retained solely to comply with legal or anti-fraud obligations).</li>
+    </ol>
+    <p><strong>Local device data:</strong> You can delete all locally saved settings and offline progress immediately at any time by clearing the app's storage in your device settings or uninstalling Skidstrike.</p>
+  </div>
+  <p>You can play solo without joining online rooms or creating a profile. Please avoid sharing personal information in your multiplayer display name or private room chat.</p>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy when Skidstrike's features or data practices change. The latest version will always be published at this URL with the updated effective date.</p>
+</body>
+</html>
